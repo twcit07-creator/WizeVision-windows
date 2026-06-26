@@ -1,0 +1,20 @@
+﻿WizeVision.Attendance.Agent
+
+
+winexe
+C#
+.cs
+D:\IT2\TransmittalGenerator\New folder\WizeVision.Attendance.Agent\WizeVision.Attendance.Agent\obj\Debug\net10.0-windows\win-x64\
+WizeVision.Attendance.Agent
+none
+false
+TRACE;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\IT2\TransmittalGenerator\New folder\WizeVision.Attendance.Agent\WizeVision.Attendance.Agent\App.xaml
+6-2120474417
+2-2004103541
+69-89061527
+261-1430811101
+Views\AutoCheckoutWarningWindow.xaml;Views\DiagnosticsWindow.xaml;Views\LockWindow.xaml;Views\LoginWindow.xaml;Views\ResumeWindow.xaml;Views\TrayStatusWindow.xaml;
+
+False
+

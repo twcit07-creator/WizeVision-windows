@@ -1,0 +1,101 @@
+﻿<Window x:Class="WizeVision.Attendance.Agent.Views.LockWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="WizeVision Idle Lock"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        WindowState="Maximized"
+        Topmost="True"
+        ShowInTaskbar="False"
+        Background="{StaticResource WizeBackgroundBrush}"
+        Closing="LockWindow_OnClosing">
+
+    <Grid>
+        <Rectangle Fill="#0D0D1A"/>
+        <Border Width="520"
+                Padding="34"
+                CornerRadius="20"
+                Background="{StaticResource WizeSurfaceBrush}"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+
+            <StackPanel
+               HorizontalAlignment="Center"
+VerticalAlignment="Center"
+Width="400">
+
+                <Border Width="70"
+        Height="70"
+        
+        CornerRadius="8"
+        HorizontalAlignment="Center"
+        VerticalAlignment="Center">
+
+                    <Image Source="/Assets/Logo.png"
+           Width="52"
+           Height="52"
+           Stretch="Uniform"
+           HorizontalAlignment="Center"
+           VerticalAlignment="Center"/>
+                </Border>
+
+                <TextBlock Text="{Binding Title}"
+                           FontSize="26"
+                           FontWeight="Bold"
+                           TextAlignment="Center"
+                           Margin="0,24,0,6" />
+
+                <TextBlock Text="{Binding Subtitle}"
+                           FontSize="14"
+                           Foreground="{StaticResource WizeMutedTextBrush}"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap"
+                           Margin="0,0,0,14" />
+
+                <TextBlock Text="{Binding IdleStartedAtText}"
+                           FontSize="13"
+                           Foreground="{StaticResource WizeWarningBrush}"
+                           TextAlignment="Center"
+                           Margin="0,0,0,22" />
+
+                <TextBlock Text="Idle Reason"
+                           FontSize="13"
+                           Foreground="{StaticResource WizeMutedTextBrush}" />
+
+                <ComboBox ItemsSource="{Binding Reasons}"
+                          SelectedItem="{Binding SelectedReason, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                            SelectedValuePath="Value"
+                            DisplayMemberPath="DisplayName"
+                            Style="{StaticResource WizeComboBoxStyle}"
+                            Margin="0,0,0,14" />
+
+                <Button x:Name="ContinueButton"
+                        Content="Continue Working"
+                        Height="46"
+                        Click="ContinueButton_OnClick" />
+
+                <TextBlock Text="{Binding StatusMessage}"
+                           Foreground="{StaticResource WizeSuccessBrush}"
+                           FontSize="12"
+                           TextWrapping="Wrap"
+                           Margin="0,14,0,0"
+                           TextAlignment="Center" />
+
+                <TextBlock Text="{Binding ErrorMessage}"
+                           Foreground="{StaticResource WizeDangerBrush}"
+                           FontSize="12"
+                           TextWrapping="Wrap"
+                           Margin="0,10,0,0"
+                           TextAlignment="Center" />
+
+                <TextBlock Text="This screen will remain locked until a valid reason is submitted."
+                           FontSize="11"
+                           Foreground="{StaticResource WizeMutedTextBrush}"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap"
+                           Margin="0,24,0,0" />
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
